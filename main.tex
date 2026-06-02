@@ -129,7 +129,7 @@
   \resumeSubHeadingListStart
     \resumeSubheading
       {California State University, Fullerton}{Fullerton, CA}
-      {B.S. Computer Science}{Expected Graduation: May 2026}
+      {B.S. Computer Science}{Expected Graduation: May 2027}
   \resumeSubHeadingListEnd
   
 %-----------COURSEWORK-----------
@@ -140,7 +140,14 @@
 
 %-----------EXPERIENCE-----------
 \section{Experience}
+
   \resumeSubHeadingListStart
+        \resumeSubheading
+      {DevOps Engineer Intern}{June 2026 -- Present}
+      {Paramount+ }{Los Angeles, CA}
+      \resumeItemListStart
+        \resumeItem{Contributing to developer infrastructure initiatives by supporting GitHub migration, CI/CD workflow automation, containerized deployment reliability, and repository standardization using Docker and Kubernetes.}
+      \resumeItemListEnd
     
       \resumeSubheading
       {Software Engineer}{July 2025 -- Present}
@@ -150,6 +157,11 @@
         \resumeItem{Reduced deployment friction and production bugs by implementing structured PR reviews and \textbf{Docker}-based containerization with automated \textbf{CI/CD} workflows within a 3-person team.}
         
       \resumeItemListEnd
+      \resumeSubHeadingListEnd
+      
+      
+        
+      
 
 % -----------Multiple Positions Heading-----------
 %    \resumeSubSubheading
@@ -171,18 +183,19 @@
 
 
 
-  \resumeSubHeadingListEnd
+  
+  
 
 
 %-----------PROJECTS-----------
 \section{Projects}
     \resumeSubHeadingListStart
 \resumeProjectHeading
-  {\underline{\textbf{\href{https://www.hooptuber.com}{HoopTuber}}} $|$ \textit{Next.js, FastAPI, Python, TypeScript, Google Cloud, Gemini API, Docker}}{Los Angeles, CA}
+  {\underline{\textbf{\href{https://www.hooptuber.com}{HoopTuber}}} $|$ \textit{Next.js, FastAPI, Python, TypeScript, Google Cloud, Vertex, Docker}}{Aug 2025 - Present}
   \resumeItemListStart
-    \resumeItem{Developed and deployed a full-stack basketball video platform, serving \textbf{200+} waitlist signups and \textbf{250+} daily beta users, validating early product-market demand.}
+    \resumeItem{Developed and deployed a full-stack basketball social media video platform, serving \textbf{400+} waitlist signups and \textbf{150+} daily beta users, validating early product-market demand.}
 \resumeItem{Improved backend reliability to support thousands of concurrent users by developing RESTful APIs in \textbf{FastAPI} to manage authentication, user workflows, and asynchronous job lifecycles.}
-\resumeItem{Scaled subscription revenue to \$500 MRR in the first month of launch by developing an AI-driven video analysis pipeline using \textbf{Gemini API} and implementing Stripe-based RBAC tiers to monetize automated highlight generation.}
+\resumeItem{Scaled subscription revenue to \$500 MRR in the first month of launch by developing an AI-driven video analysis pipeline using \textbf{Vertex} and implementing Stripe-based RBAC tiers to monetize automated highlight generation.}
 %\resumeItem{Designed an event-driven video processing pipeline leveraging GCS, Pub/Sub, and Python background workers for asynchronous ingestion, orchestration, and stateful processing at scale.}
 \resumeItem{Improved release reliability and deployment speed by implementing Docker-based containerization and automated CI/CD pipelines across the entire stack.}
 
@@ -198,17 +211,16 @@
             
           \resumeItemListEnd
           \resumeProjectHeading
-          {\textbf{\underline{\href{https://drive.google.com/file/d/1-3CXpdN4ua2bOsBoWWPDHprbmG6dytwZ/view?usp=sharing}{Car Infotainment System}}} $|$ \textit{React, FastAPI, OBD, WebSockets, Mapbox, Java, Docker} }{August 2025 - Dec 2025}
+          {\textbf{\underline{\href{https://github.com/chrisalpuerto/redis-cache-proxy}{Redis Cache Proxy}}} $|$ \textit{Golang, Google Cloud Run, GitHub Actions, Docker, Upstash} }{April 2026 - Present}
           \resumeItemListStart
-            \resumeItem{Developed a real-time customizable car dashboard within a team of 4 using \textbf{React} for the frontend, while building REST APIs  with \textbf{FastAPI} to handle authentication, Spotify control, navigation, and weather integrations}
-            \resumeItem{Built a WebSocket streaming layer with \textbf{Python} to broadcast live vehicle telemetry (RPM, speed, temp) from mock generators and real OBD-II hardware to read real ECU data from a physical vehicle with low-latency updates}
-            \resumeItem{Designed and implemented REST APIs with FastAPI for Mapbox routing, Spotify media control, and user management, with role-based access control and OAuth authentication.}
+            \resumeItem{Built a Go-based Redis caching service using Upstash Redis to cache frequently requested job and user metadata.}
+            \resumeItem{Reduced repeated backend/database lookups by \textbf{60\%} by serving cached responses through a lightweight REST API inside Google Cloud Run, improving response speed and lowering unnecessary cloud/API usage.}
           \resumeItemListEnd
 
           \resumeProjectHeading
           {\textbf{{\underline{\href{https://github.com/chrisalpuerto/Trading-System-for-ETFs}{Trading System For ETFs}}} $|$  }\textit{Python, JavaScript, HTML/CSS, Flask, YFinance API,}}{Aug 2024 -- Dec 2024}
           \resumeItemListStart
-            \resumeItem{Reduced simulated risk exposure by developing an automated ETF trading system in Python that enabled users to backtest SMA, Bollinger Bands, and MACD strategies on a \$100K virtual portfolio before deploying capital in live markets.}
+            \resumeItem{Reduced simulated risk exposure by developing an automated ETF trading system in Python that enabled users to backtest SMA, Bollinger Bands, and MACD strategies on a \$100K virtual portfolio.}
             \resumeItem{Developed and deployed a full-stack platform with \textbf{Flask} and \textbf{JavaScript/HTML} on Heroku, using the Yahoo Finance API to visualize historical ETF data, custom date ranges, and strategy performance.}
             
           \resumeItemListEnd
@@ -223,9 +235,9 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, TypeScript, JavaScript, Go, SQL, C++, Bash, HTML / CSS} \\
-     \textbf{Frameworks}{: React, Node.js, Next.js, Flask, FastAPI, PyTorch, Tensorflow} \\
-     \textbf{Tools}{: Git, GitHub, GitHub Actions, Docker, VS Code, GCP Services, AWS S3, Jira} \\
+     \textbf{Languages}{: Python, TypeScript, JavaScript, Golang, SQL, C++, Bash, HTML / CSS} \\
+     \textbf{Frameworks}{: React, Node.js, Next.js, Flask, FastAPI, Gin} \\
+     \textbf{Tools}{: Git, GitHub, GitHub Actions, Docker, Kubernetes VS Code, Google Cloud Platform Services, AWS, Jira} \\
      \textbf{Concepts}{: REST APIs, CI/CD, WebSockets, Agile/Scrum, Database Design, Cloud Deployment, RBAC, API Design}
     }}
  \end{itemize}
